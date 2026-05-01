@@ -1,0 +1,20 @@
+# Build and Run Artifacts
+# -------------------------
+
+# Compiled executables
+*.exe
+*.out
+
+# Object files and temporary files
+*.o
+*.obj
+*.tmp
+
+# Build directories
+build/
+bin/
+
+# Editor and system files
+.DS_Store
+*.swp
+*~
